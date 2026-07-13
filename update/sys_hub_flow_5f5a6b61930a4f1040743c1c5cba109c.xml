@@ -1,0 +1,1810 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=427000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Update the Activity stream on a NeedIt Task record with the text from a received email.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>update_needit_task_on_reply</internal_name>
+        <label_cache>[{"name":"Inbound Email_1.target_record","label":"Trigger - Inbound Email➛NeedIt Task Record","reference":"x_58872_needit_needit_task","reference_display":"NeedIt Task","type":"reference","base_type":"reference","usedInstances":{"3f8beaff-4030-45c9-bd1e-7bf8f5b54a2c":["record"]},"attributes":{"test_input_hidden":"true"}},{"name":"Inbound Email_1.body_text","label":"Trigger - Inbound Email➛Body Text","type":"string_full_utf8","base_type":"string_full_utf8","usedInstances":{"3f8beaff-4030-45c9-bd1e-7bf8f5b54a2c":["work_notes"]},"attributes":{"test_input_hidden":"true"}}]</label_cache>
+        <master_snapshot>3ffb23ad930a4f1040743c1c5cba1097</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Update NeedIt Task on Reply</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>e80ca3ad930a4f1040743c1c5cba103d</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:12:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5f5a6b61930a4f1040743c1c5cba109c</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>Update NeedIt Task on Reply</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name>sys_hub_flow_5f5a6b61930a4f1040743c1c5cba109c</sys_update_name>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:55</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>f40ca3ad930a4f1040743c1c5cba10fe</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_variable_value action="delete_multiple" query="document_key=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_flow_email_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <email_conditions table="sys_email">receive_type=reply^NQsubjectLIKEOverdue NeedIt Task<item display_value="Reply" endquery="false" field="receive_type" goto="false" newquery="false" operator="=" or="false" value="reply"/>
+            <item endquery="false" field="subject" goto="false" newquery="true" operator="LIKE" or="false" value="Overdue NeedIt Task"/>
+        </email_conditions>
+        <event_name>email.read</event_name>
+        <name/>
+        <order/>
+        <published_version/>
+        <stop_condition_evaluation>true</stop_condition_evaluation>
+        <sys_class_name>sys_flow_email_trigger</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e80ca3ad930a4f1040743c1c5cba103d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:53</sys_updated_on>
+        <target_table>x_58872_needit_needit_task</target_table>
+        <trigger_definition display_value="Inbound Email">6f0180400b320300f4eb8bf637673ad4</trigger_definition>
+    </sys_flow_email_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=5f5a6b61930a4f1040743c1c5cba109c^sys_idNOT IN2f5a6b61930a4f1040743c1c5cba109e"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>5f5a6b61930a4f1040743c1c5cba109c</id>
+        <name>Update NeedIt Task on Reply</name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:12:43</sys_created_on>
+        <sys_id>2f5a6b61930a4f1040743c1c5cba109e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:12:43</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=2f5a6b61930a4f1040743c1c5cba109e"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=5f5a6b61930a4f1040743c1c5cba109c^sys_idNOT IN247a67a1930a4f1040743c1c5cba1072,347a67a1930a4f1040743c1c5cba10ca,347a67a1930a4f1040743c1c5cba10f0,787a67a1930a4f1040743c1c5cba10a4,a47a67a1930a4f1040743c1c5cba108b,cc7a27a1930a4f1040743c1c5cba1046,ec7a67a1930a4f1040743c1c5cba1033"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=string_full_utf8,uiTypeLabel=String (Full UTF-8)</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>body_text</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">string_full_utf8</internal_type>
+        <label>Body Text</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</model>
+        <model_id>5f5a6b61930a4f1040743c1c5cba109c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:04</sys_created_on>
+        <sys_id>247a67a1930a4f1040743c1c5cba1072</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=247a67a1930a4f1040743c1c5cba1072"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>target_table_name</dependent>
+        <dependent_on_field>target_table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>target_record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Target Record</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</model>
+        <model_id>5f5a6b61930a4f1040743c1c5cba109c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:05</sys_created_on>
+        <sys_id>347a67a1930a4f1040743c1c5cba10ca</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=347a67a1930a4f1040743c1c5cba10ca"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=string_full_utf8,uiTypeLabel=String (Full UTF-8)</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>from_address</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">string_full_utf8</internal_type>
+        <label>From address</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</model>
+        <model_id>5f5a6b61930a4f1040743c1c5cba109c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:05</sys_created_on>
+        <sys_id>347a67a1930a4f1040743c1c5cba10f0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=347a67a1930a4f1040743c1c5cba10f0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>user</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>User</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</model>
+        <model_id>5f5a6b61930a4f1040743c1c5cba109c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sys_user">sys_user</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:04</sys_created_on>
+        <sys_id>787a67a1930a4f1040743c1c5cba10a4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=787a67a1930a4f1040743c1c5cba10a4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=string_full_utf8,uiTypeLabel=String (Full UTF-8)</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>subject</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">string_full_utf8</internal_type>
+        <label>Subject</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</model>
+        <model_id>5f5a6b61930a4f1040743c1c5cba109c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:04</sys_created_on>
+        <sys_id>a47a67a1930a4f1040743c1c5cba108b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a47a67a1930a4f1040743c1c5cba108b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>inbound_email</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Inbound Email</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</model>
+        <model_id>5f5a6b61930a4f1040743c1c5cba109c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sys_email">sys_email</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual>type=received^sys_created_onONLast 3 months@javascript:gs.beginningOfLast3Months()@javascript:gs.endOfLast3Months()^EQ</reference_qual>
+        <reference_qual_condition table="sys_email">type=received^sys_created_onONLast 3 months@javascript:gs.beginningOfLast3Months()@javascript:gs.endOfLast3Months()^EQ<item display_value="received" endquery="false" field="type" goto="false" newquery="false" operator="=" or="false" value="received"/>
+            <item endquery="false" field="sys_created_on" goto="false" newquery="false" operator="ON" or="false" value="Last 3 months@javascript:gs.beginningOfLast3Months()@javascript:gs.endOfLast3Months()"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </reference_qual_condition>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:02</sys_created_on>
+        <sys_id>cc7a27a1930a4f1040743c1c5cba1046</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cc7a27a1930a4f1040743c1c5cba1046"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>target_table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Target Table</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</model>
+        <model_id>5f5a6b61930a4f1040743c1c5cba109c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:04</sys_created_on>
+        <sys_id>ec7a67a1930a4f1040743c1c5cba1033</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ec7a67a1930a4f1040743c1c5cba1033"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=5f5a6b61930a4f1040743c1c5cba109c^sys_idNOT INc36aaf61930a4f1040743c1c5cba1070"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</flow>
+        <generation_source/>
+        <name>Inbound Email</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:12:58</sys_created_on>
+        <sys_id>c36aaf61930a4f1040743c1c5cba1070</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:50</sys_updated_on>
+        <trigger_definition display_value="Inbound Email">6f0180400b320300f4eb8bf637673ad4</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+WWXW/TMBSG/4qV6zLSplvL7hAwaQJtYqvgAkbk2CeNwbWD7XQLiP/OsZOs6cfGxiYB4mZdbPd8vOd9Gn/4HkmagYwOo1cLKiRhWnHhhFY2GkRCOTCKylldAp5Y21tQxanTpo4OcyotDKLc6MUMFqWkDq4XteFgosNhHA+iJZUVnNf2mGMwDKHowocFnzhdCx5O4pYBBmIJqcMCPlZxnHADpaw/nby1VfYZmHtz/PrV6RIMr4CcAPBjR2bUfsEQrBAST6vo8MPFICqpwWTOl/J9Y8vHTjsRXqy17+scTuNhnIwnbJIMR0kc52PI6HA82qfPJgdJPsFztyh4c4tuh6Z9seDKgeLAr5XcFtwA5adKrhYKHNhaE8Rp8rWiUuQ1uSwEK0ioxBLrqHGk1pUhudSXe2GgV1Z8w5rGsc9vIAfUiPkibW3T8MWot55yYXHWddd40FwLBqelz92M2NFMQvMv07JaqJNGEHzmkNNKunftqHGlshgUSt+276Oz1XmhL8+6rEdCBY3aTakZlddP1DkjssqBDWPuZEizCgfuvxUtR9GP0EPqZekKaVOmTdV4oG3tSIBsvWqZEaV7zhzasc33Y7CC5zRMbosY/zgPG/fDZXQLLrpNtVwJ15bbk/L33H98XW6w/kGcJTEaf7f1J9Czftf/Ro1uU4Z+fw9w+KwAUhqhjXA1meNIlHe6w1U0wBxTEb30f3DFEKEyXSneWL87YDcsv274G3z+11l8KazA7GlpdAnG+RrnUnDYK6psL4DdNt/gm7bN71nMl1K+pJiON6G9o5poGKRZuQspv+Di3OkSJ6UZWCvUfJuQTGsJVN2bkOQWQiwmXf3YpuCP0TCwFTXDR8RmZip4etSKGMhBXsbTG8nJ++RsK3SHLtymeH1VHsDV+8KThO0MupLAEo0HA1veUORSuCI84QNY9yQISkL+P4CUr3W1+nJ9oO3m/8bcmb8ikTNgOBQSMNuiLgicBqPdF7zxLeDhpWIOLm3Gt2LtKt2fTiejVOEFTbjuwzX3tA0IH+MSN/P5yUnTXeAxezZEHsfT/WSYeB4hm7CY4tXugLNknO33eNyl3u723A4t+yI98P0W4hKdB9hMUw+1VjOBU+ErDoVieoG/HCRcjZu33BqJ03/z5fZ497SLn4gMKcPmDAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>email</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=5f5a6b61930a4f1040743c1c5cba109c^sys_idNOT INe1bb6fe9930a4f1040743c1c5cba1032"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:18:35</sys_created_on>
+        <sys_id>e1bb6fe9930a4f1040743c1c5cba1032</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 10:48:08</sys_updated_on>
+        <ui_id>3f8beaff-4030-45c9-bd1e-7bf8f5b54a2c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K8hnhBJCu5TbqmylSl0qtVUv3cqaxAO16thZ24GyiP++k8QBVKouSL2gPSHPh/3eyzzmacWkYCM2QBHFF/F5lsRJ0o+i/nAQp+dJGvdFAogx6zINOVKlxcxYQec5qLIKrFbXOjWlFp0fOUjF454HO0PPm8r1mmqFdIWC5WNooUj2IpWwqNno6bnLCrB0u0fLRqt3qUPhKUhRUeldi+89Xr8sqrMwWZmj9ly2wZvQOQ6ZzvWYMtRUwYmjLsM3j1ogAZmCcthlOWgB3tglG3lbUsAiiFutlpuKF6l9QzSHNyf/0MuDqKqbIjHLggibIw8CNeHpGDzc082ZL+1GLyMzdI0mAqdQKn+5G2sKbgsvjW5aPKSq7TaqzPWkUYRtLtj5HqUjEFhUPCvkDa3p/YtZ3LUgr6SuJQkUlclAbU7gvZVp6Ss4K4YKa41zKAqpZ7ywZi7rZoKS92aKDr2pMgt608mZ7kFW4e6RqtC7ovi4Dj+ClRWJn3QNNa+7zC3dpQLntlRIQ/67rJA0xAIFXqtQS8DrSaiaMysL/52emmMAvu4GA6Rnn01YdrEdqJ07tyZ442fD4bc+14hC+vbHg3vdn/4JJa9956FJHmeEA2C2RnioP//HsIMX9mI3u72dSZMITjj7MicMT8kJgcbJW+FfBoj6n/7F7kxSPfNuZ/gXxr5ybYjwrzKKErG/EVIjltzT9Hy0DY5tP84xB/BqHXMlUQn3AdHWLpgTbo+8If7OMiHZeQzJzQL5wg0SnZJz/psd8vwXaP4VOEYJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e1bb6fe9930a4f1040743c1c5cba1032"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>body_text</element>
+        <help/>
+        <hint/>
+        <label>Body Text</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:04</sys_created_on>
+        <sys_id>2c7a67a1930a4f1040743c1c5cba1086</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:13:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>from_address</element>
+        <help/>
+        <hint/>
+        <label>From address</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:05</sys_created_on>
+        <sys_id>307aa7a1930a4f1040743c1c5cba1005</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:13:05</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>inbound_email</element>
+        <help/>
+        <hint>The record representing the inbound email.</hint>
+        <label>Inbound Email</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:04</sys_created_on>
+        <sys_id>a47a67a1930a4f1040743c1c5cba102d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:13:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>target_table_name</element>
+        <help/>
+        <hint/>
+        <label>Target Table</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:04</sys_created_on>
+        <sys_id>a87a67a1930a4f1040743c1c5cba106d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:13:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>user</element>
+        <help/>
+        <hint/>
+        <label>User</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:05</sys_created_on>
+        <sys_id>b87a67a1930a4f1040743c1c5cba10c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:13:05</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>target_record</element>
+        <help/>
+        <hint/>
+        <label>Target Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:05</sys_created_on>
+        <sys_id>b87a67a1930a4f1040743c1c5cba10eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:13:05</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>subject</element>
+        <help/>
+        <hint/>
+        <label>Subject</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:13:04</sys_created_on>
+        <sys_id>fc7a67a1930a4f1040743c1c5cba109f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:13:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_5f5a6b61930a4f1040743c1c5cba109c"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Update the Activity stream on a NeedIt Task record with the text from a received email.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>update_needit_task_on_reply</internal_name>
+        <label_cache>[{"name":"Inbound Email_1.target_record","label":"Trigger - Inbound Email➛NeedIt Task Record","reference":"x_58872_needit_needit_task","reference_display":"NeedIt Task","type":"reference","base_type":"reference","usedInstances":{"3f8beaff-4030-45c9-bd1e-7bf8f5b54a2c":["record"]},"attributes":{"test_input_hidden":"true"}},{"name":"Inbound Email_1.body_text","label":"Trigger - Inbound Email➛Body Text","type":"string_full_utf8","base_type":"string_full_utf8","usedInstances":{"3f8beaff-4030-45c9-bd1e-7bf8f5b54a2c":["work_notes"]},"attributes":{"test_input_hidden":"true"}}]</label_cache>
+        <master>true</master>
+        <name>Update NeedIt Task on Reply</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Update NeedIt Task on Reply">5f5a6b61930a4f1040743c1c5cba109c</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3ffb23ad930a4f1040743c1c5cba1097</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:51</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_variable_value action="delete_multiple" query="document_key=3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=3ffb23ad930a4f1040743c1c5cba1097^sys_idNOT IN480c23ad930a4f1040743c1c5cba1099"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>3ffb23ad930a4f1040743c1c5cba1097</id>
+        <name>Update NeedIt Task on Reply</name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:51</sys_created_on>
+        <sys_id>480c23ad930a4f1040743c1c5cba1099</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:51</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=480c23ad930a4f1040743c1c5cba1099"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=3ffb23ad930a4f1040743c1c5cba1097^sys_idNOT IN1c0c63ad930a4f1040743c1c5cba10a7,400c63ad930a4f1040743c1c5cba1037,580c63ad930a4f1040743c1c5cba10da,900c63ad930a4f1040743c1c5cba10c1,940c63ad930a4f1040743c1c5cba1050,c40c63ad930a4f1040743c1c5cba1011,c80c23ad930a4f1040743c1c5cba109b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=string_full_utf8,uiTypeLabel=String (Full UTF-8)</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>from_address</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">string_full_utf8</internal_type>
+        <label>From address</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">3ffb23ad930a4f1040743c1c5cba1097</model>
+        <model_id>3ffb23ad930a4f1040743c1c5cba1097</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>1c0c63ad930a4f1040743c1c5cba10a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1c0c63ad930a4f1040743c1c5cba10a7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=string_full_utf8,uiTypeLabel=String (Full UTF-8)</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>subject</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">string_full_utf8</internal_type>
+        <label>Subject</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">3ffb23ad930a4f1040743c1c5cba1097</model>
+        <model_id>3ffb23ad930a4f1040743c1c5cba1097</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>400c63ad930a4f1040743c1c5cba1037</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=400c63ad930a4f1040743c1c5cba1037"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>target_table_name</dependent>
+        <dependent_on_field>target_table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>target_record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Target Record</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">3ffb23ad930a4f1040743c1c5cba1097</model>
+        <model_id>3ffb23ad930a4f1040743c1c5cba1097</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>580c63ad930a4f1040743c1c5cba10da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=580c63ad930a4f1040743c1c5cba10da"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>user</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>User</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Update NeedIt Task on Reply">3ffb23ad930a4f1040743c1c5cba1097</model>
+        <model_id>3ffb23ad930a4f1040743c1c5cba1097</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sys_user">sys_user</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>900c63ad930a4f1040743c1c5cba10c1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=900c63ad930a4f1040743c1c5cba10c1"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>inbound_email</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Inbound Email</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Update NeedIt Task on Reply">3ffb23ad930a4f1040743c1c5cba1097</model>
+        <model_id>3ffb23ad930a4f1040743c1c5cba1097</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sys_email">sys_email</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual>type=received^sys_created_onONLast 3 months@javascript:gs.beginningOfLast3Months()@javascript:gs.endOfLast3Months()^EQ</reference_qual>
+        <reference_qual_condition table="sys_email">type=received^sys_created_onONLast 3 months@javascript:gs.beginningOfLast3Months()@javascript:gs.endOfLast3Months()^EQ<item display_value="received" endquery="false" field="type" goto="false" newquery="false" operator="=" or="false" value="received"/>
+            <item endquery="false" field="sys_created_on" goto="false" newquery="false" operator="ON" or="false" value="Last 3 months@javascript:gs.beginningOfLast3Months()@javascript:gs.endOfLast3Months()"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </reference_qual_condition>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>940c63ad930a4f1040743c1c5cba1050</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=940c63ad930a4f1040743c1c5cba1050"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>target_table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Target Table</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">3ffb23ad930a4f1040743c1c5cba1097</model>
+        <model_id>3ffb23ad930a4f1040743c1c5cba1097</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:51</sys_created_on>
+        <sys_id>c40c63ad930a4f1040743c1c5cba1011</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:51</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c40c63ad930a4f1040743c1c5cba1011"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=string_full_utf8,uiTypeLabel=String (Full UTF-8)</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>body_text</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">string_full_utf8</internal_type>
+        <label>Body Text</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="Update NeedIt Task on Reply">3ffb23ad930a4f1040743c1c5cba1097</model>
+        <model_id>3ffb23ad930a4f1040743c1c5cba1097</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:51</sys_created_on>
+        <sys_id>c80c23ad930a4f1040743c1c5cba109b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:51</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c80c23ad930a4f1040743c1c5cba109b"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=3ffb23ad930a4f1040743c1c5cba1097^sys_idNOT INd00ca3ad930a4f1040743c1c5cba1024"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Update NeedIt Task on Reply">3ffb23ad930a4f1040743c1c5cba1097</flow>
+        <generation_source/>
+        <name>Inbound Email</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:53</sys_created_on>
+        <sys_id>d00ca3ad930a4f1040743c1c5cba1024</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:53</sys_updated_on>
+        <trigger_definition display_value="Inbound Email">6f0180400b320300f4eb8bf637673ad4</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+WWXW/TMBSG/4qV6zLSplvL7hAwaQJtYqvgAkbk2CeNwbWD7XQLiP/OsZOs6cfGxiYB4mZdbPd8vOd9Gn/4HkmagYwOo1cLKiRhWnHhhFY2GkRCOTCKylldAp5Y21tQxanTpo4OcyotDKLc6MUMFqWkDq4XteFgosNhHA+iJZUVnNf2mGMwDKHowocFnzhdCx5O4pYBBmIJqcMCPlZxnHADpaw/nby1VfYZmHtz/PrV6RIMr4CcAPBjR2bUfsEQrBAST6vo8MPFICqpwWTOl/J9Y8vHTjsRXqy17+scTuNhnIwnbJIMR0kc52PI6HA82qfPJgdJPsFztyh4c4tuh6Z9seDKgeLAr5XcFtwA5adKrhYKHNhaE8Rp8rWiUuQ1uSwEK0ioxBLrqHGk1pUhudSXe2GgV1Z8w5rGsc9vIAfUiPkibW3T8MWot55yYXHWddd40FwLBqelz92M2NFMQvMv07JaqJNGEHzmkNNKunftqHGlshgUSt+276Oz1XmhL8+6rEdCBY3aTakZlddP1DkjssqBDWPuZEizCgfuvxUtR9GP0EPqZekKaVOmTdV4oG3tSIBsvWqZEaV7zhzasc33Y7CC5zRMbosY/zgPG/fDZXQLLrpNtVwJ15bbk/L33H98XW6w/kGcJTEaf7f1J9Czftf/Ro1uU4Z+fw9w+KwAUhqhjXA1meNIlHe6w1U0wBxTEb30f3DFEKEyXSneWL87YDcsv274G3z+11l8KazA7GlpdAnG+RrnUnDYK6psL4DdNt/gm7bN71nMl1K+pJiON6G9o5poGKRZuQspv+Di3OkSJ6UZWCvUfJuQTGsJVN2bkOQWQiwmXf3YpuCP0TCwFTXDR8RmZip4etSKGMhBXsbTG8nJ++RsK3SHLtymeH1VHsDV+8KThO0MupLAEo0HA1veUORSuCI84QNY9yQISkL+P4CUr3W1+nJ9oO3m/8bcmb8ikTNgOBQSMNuiLgicBqPdF7zxLeDhpWIOLm3Gt2LtKt2fTiejVOEFTbjuwzX3tA0IH+MSN/P5yUnTXeAxezZEHsfT/WSYeB4hm7CY4tXugLNknO33eNyl3u723A4t+yI98P0W4hKdB9hMUw+1VjOBU+ErDoVieoG/HCRcjZu33BqJ03/z5fZ497SLn4gMKcPmDAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>email</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=3ffb23ad930a4f1040743c1c5cba1097^sys_idNOT IN5c0ca3ad930a4f1040743c1c5cba1022"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Update NeedIt Task on Reply">3ffb23ad930a4f1040743c1c5cba1097</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:53</sys_created_on>
+        <sys_id>5c0ca3ad930a4f1040743c1c5cba1022</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:53</sys_updated_on>
+        <ui_id>3f8beaff-4030-45c9-bd1e-7bf8f5b54a2c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K8hnhBJCu5TbqmylSl0qtVUv3cqaxAO16thZ24GyiP++k8QBVKouSL2gPSHPh/3eyzzmacWkYCM2QBHFF/F5lsRJ0o+i/nAQp+dJGvdFAogx6zINOVKlxcxYQec5qLIKrFbXOjWlFp0fOUjF454HO0PPm8r1mmqFdIWC5WNooUj2IpWwqNno6bnLCrB0u0fLRqt3qUPhKUhRUeldi+89Xr8sqrMwWZmj9ly2wZvQOQ6ZzvWYMtRUwYmjLsM3j1ogAZmCcthlOWgB3tglG3lbUsAiiFutlpuKF6l9QzSHNyf/0MuDqKqbIjHLggibIw8CNeHpGDzc082ZL+1GLyMzdI0mAqdQKn+5G2sKbgsvjW5aPKSq7TaqzPWkUYRtLtj5HqUjEFhUPCvkDa3p/YtZ3LUgr6SuJQkUlclAbU7gvZVp6Ss4K4YKa41zKAqpZ7ywZi7rZoKS92aKDr2pMgt608mZ7kFW4e6RqtC7ovi4Dj+ClRWJn3QNNa+7zC3dpQLntlRIQ/67rJA0xAIFXqtQS8DrSaiaMysL/52emmMAvu4GA6Rnn01YdrEdqJ07tyZ442fD4bc+14hC+vbHg3vdn/4JJa9956FJHmeEA2C2RnioP//HsIMX9mI3u72dSZMITjj7MicMT8kJgcbJW+FfBoj6n/7F7kxSPfNuZ/gXxr5ybYjwrzKKErG/EVIjltzT9Hy0DY5tP84xB/BqHXMlUQn3AdHWLpgTbo+8If7OMiHZeQzJzQL5wg0SnZJz/psd8vwXaP4VOEYJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5c0ca3ad930a4f1040743c1c5cba1022"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>from_address</element>
+        <help/>
+        <hint/>
+        <label>From address</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>180c63ad930a4f1040743c1c5cba10bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>subject</element>
+        <help/>
+        <hint/>
+        <label>Subject</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>1c0c63ad930a4f1040743c1c5cba104b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>body_text</element>
+        <help/>
+        <hint/>
+        <label>Body Text</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:51</sys_created_on>
+        <sys_id>4c0c63ad930a4f1040743c1c5cba100c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:51</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>inbound_email</element>
+        <help/>
+        <hint>The record representing the inbound email.</hint>
+        <label>Inbound Email</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>900c63ad930a4f1040743c1c5cba10a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>target_table_name</element>
+        <help/>
+        <hint/>
+        <label>Target Table</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>c40c63ad930a4f1040743c1c5cba1032</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>target_record</element>
+        <help/>
+        <hint/>
+        <label>Target Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:53</sys_created_on>
+        <sys_id>d40c63ad930a4f1040743c1c5cba10ef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>user</element>
+        <help/>
+        <hint/>
+        <label>User</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:52</sys_created_on>
+        <sys_id>dc0c63ad930a4f1040743c1c5cba10d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_3ffb23ad930a4f1040743c1c5cba1097"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>5f5a6b61930a4f1040743c1c5cba109c</sys_id>
+        <latest_snapshot>3ffb23ad930a4f1040743c1c5cba1097</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch2-hotfix3a-07-01-2026_07-02-2026_1220.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=5f5a6b61930a4f1040743c1c5cba109c^sys_idNOT IN6c0ca3ad930a4f1040743c1c5cba103e"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"6c0ca3ad930a4f1040743c1c5cba103e","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>5f5a6b61930a4f1040743c1c5cba109c</plan_id>
+        <snapshot>f7ed80fd934acf105b78f4b47aba1018</snapshot>
+        <sys_created_by>andy.parker@uk.ey.com</sys_created_by>
+        <sys_created_on>2026-07-13 08:19:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6c0ca3ad930a4f1040743c1c5cba103e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>andy.parker@uk.ey.com</sys_updated_by>
+        <sys_updated_on>2026-07-13 08:19:53</sys_updated_on>
+        <trigger display_value="">e80ca3ad930a4f1040743c1c5cba103d</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=5f5a6b61930a4f1040743c1c5cba109c"/>
+</record_update>
